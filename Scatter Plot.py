@@ -1,0 +1,8 @@
+plt.figure(figsize=(8, 6))
+sns.scatterplot(x='sepal length (cm)', y='petal length (cm)', hue='species', data=df, palette='deep')
+plt.title("Sepal Length vs. Petal Length by Species")
+plt.xlabel("Sepal Length (cm)")
+plt.ylabel("Petal Length (cm)")
+plt.legend(title="Species")
+plt.tight_layout()
+plt.show()

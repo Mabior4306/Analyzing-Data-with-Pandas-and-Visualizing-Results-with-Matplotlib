@@ -1,0 +1,12 @@
+df['day'] = range(1, len(df) + 1)
+
+plt.figure(figsize=(10, 5))
+plt.plot(df['day'], df['sepal length (cm)'], label='Sepal Length', color='green')
+plt.plot(df['day'], df['petal length (cm)'], label='Petal Length', color='purple')
+plt.title("Simulated Time-Series of Sepal & Petal Lengths")
+plt.xlabel("Day")
+plt.ylabel("Length (cm)")
+plt.legend()
+plt.grid(True)
+plt.tight_layout()
+plt.show()

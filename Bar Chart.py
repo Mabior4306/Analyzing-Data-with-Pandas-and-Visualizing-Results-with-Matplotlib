@@ -1,0 +1,7 @@
+plt.figure(figsize=(8, 6))
+sns.barplot(x='species', y='petal length (cm)', data=df, palette='viridis')
+plt.title("Average Petal Length per Species")
+plt.xlabel("Species")
+plt.ylabel("Petal Length (cm)")
+plt.tight_layout()
+plt.show()

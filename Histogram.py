@@ -1,0 +1,7 @@
+plt.figure(figsize=(8, 6))
+sns.histplot(df['sepal width (cm)'], bins=15, kde=True, color='skyblue')
+plt.title("Distribution of Sepal Width")
+plt.xlabel("Sepal Width (cm)")
+plt.ylabel("Frequency")
+plt.tight_layout()
+plt.show()
